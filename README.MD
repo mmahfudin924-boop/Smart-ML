@@ -101,7 +101,7 @@ Metode utama adalah **ward dengan k=2** (Silhouette 0,258). Average dan single m
 
 ## Anggota Kelompok
 | Nama | Peran |
-|---|---|---|
+|---|---|
 | Chelsea Junior P | Clustering |
 | Wildanul Ikhsan | Classification |
 | Mohammad Mahfudin | Aplikasi |
