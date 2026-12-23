@@ -100,8 +100,8 @@ Metode utama adalah **ward dengan k=2** (Silhouette 0,258). Average dan single m
 - [Dry Bean](https://archive.ics.uci.edu/dataset/602/dry+bean)
 
 ## Anggota Kelompok
-| Nama | NIM | Peran |
+| Nama | Peran |
 |---|---|---|
-| Chelsea Junior P | 2413020021 | Clustering |
-| Wildanul Ikhsan | 2413020132 | Classification |
-| Mohammad Mahfudin | 2413020130 | Aplikasi |
+| Chelsea Junior P | Clustering |
+| Wildanul Ikhsan | Classification |
+| Mohammad Mahfudin | Aplikasi |
