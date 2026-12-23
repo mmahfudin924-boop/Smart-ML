@@ -73,7 +73,7 @@ def beranda():
     with st.container(key="kartu_anggota"):
         st.subheader("Anggota kelompok")
         st.table(pd.DataFrame({
-            "Nama": ["Anggota 1", "Anggota 2", "Anggota 3"],
+            "Nama": ["Chelsea Junior P", "Wildanul Ikhsan", "Mohammad Mahfudin"],
             "Peran": ["Clustering", "Classification", "Aplikasi"]}))
 
 
