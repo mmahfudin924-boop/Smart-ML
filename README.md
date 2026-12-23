@@ -2,7 +2,7 @@
 
 Proyek UAS Machine Learning: clustering pelanggan grosir dan klasifikasi jenis kacang dalam satu aplikasi Streamlit.
 
-**Aplikasi online:** https://nama-app.streamlit.app
+**Aplikasi online:** https://smart-ml-clusterandclasification.streamlit.app/
 
 | Modul | Algoritma | Dataset |
 |---|---|---|
@@ -100,8 +100,8 @@ Metode utama adalah **ward dengan k=2** (Silhouette 0,258). Average dan single m
 - [Dry Bean](https://archive.ics.uci.edu/dataset/602/dry+bean)
 
 ## Anggota Kelompok
-| Nama | NIM | Peran |
-|---|---|---|
-| Chelsea Junior P | 2413020021 | Clustering |
-| Wildanul Ikhsan | 2413020132 | Classification |
-| Mohammad Mahfudin | 2413020130 | Aplikasi |
+| Nama | Peran |
+|---|---|
+| Chelsea Junior P | Clustering |
+| Wildanul Ikhsan | Classification |
+| Mohammad Mahfudin | Aplikasi |
