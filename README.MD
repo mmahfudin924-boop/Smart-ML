@@ -2,7 +2,7 @@
 
 Proyek UAS Machine Learning: clustering pelanggan grosir dan klasifikasi jenis kacang dalam satu aplikasi Streamlit.
 
-**Aplikasi online:** https://nama-app.streamlit.app
+**Aplikasi online:** https://smart-ml-clusterandclasification.streamlit.app/
 
 | Modul | Algoritma | Dataset |
 |---|---|---|
