@@ -1,0 +1,14 @@
+name: Catat Deployment
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  catat:
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+      url: https://smart-ml-clusterandclasification.streamlit.app/
+    steps:
+      - run: echo "Aplikasi dijalankan oleh Streamlit Community Cloud"
